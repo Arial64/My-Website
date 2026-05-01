@@ -117,19 +117,25 @@ body,html {
     padding: 24px;
     font-family: "Space Mono", monospace;
 }
+.panel-nav {
+    background-color: #393E41;
+    border-radius: 17px;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+}
 .panel-close {
     float: right;
     background: none;
     border: none;
     font-size: 1.2rem;
     cursor: pointer;
-    color: #393E41;
+    color: #f1f1f1;
 }
 .panel-judul {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #393E41;
-    margin-bottom: 20px;
+    color: #f1f1f1;
 }
 
 .sosmed-item {
