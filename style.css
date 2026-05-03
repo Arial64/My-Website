@@ -5,10 +5,16 @@
     overflow-x: hidden;
 }
 
+:root {
+    --bg: #f1f1f1;
+    --txt: #2b8ee1;
+    --ob: #393E41;
+}
+
 body,html {
     overflow: hidden;
     font-family: "Space Mono", monospace;
-    background-color: #f1f1f1;
+    background-color: var(--bg);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -27,22 +33,22 @@ body,html {
     justify-content: center;
     text-align: center;
     padding: 5vw;
-    background-color: #f1f1f1;
+    background-color: var(--bg);
     flex-grow: 1;
     border-radius: 12px;
     align-items: center;
 }
 .hy {
-    color: #393E41;
+    color: var(--txt);
     font-size: clamp(2rem, 8vw, 3.2rem);
 }
 .ak {
-    font-weight: 600; color: #E94F37;
+    font-weight: 600; color: var(--ob);
     font-size: clamp(2rem, 8vw, 3.2rem);
 
 }
 .ab {
-    color: #393E41; font-size: clamp(14px, 3vw, 18px);
+    color: var(--txt); font-size: clamp(14px, 3vw, 18px);
 }
 
 .nav-grid {
@@ -57,16 +63,16 @@ body,html {
     flex-direction: column;
     align-items: center;
     text-decoration: none;
-    color: #393E41;
+    color: var(--txt);
 }
 
 .nav-item:hover .nav-box {
-    background-color: rgba(233, 79, 55, 1);
+    background-color: rgba(43, 142, 225, 1);
     border-radius: 17px;
 }
 
 .nav-box {
-    background-color: rgba(233, 79, 55, 0.75);
+    background-color: rgba(43, 142, 225, 0.75);
     border-radius: 17px;
     padding: clamp(12px, 3vw, 20px);
     display: flex;
@@ -94,7 +100,7 @@ body,html {
     font-family: "Space Mono",monospace;
     font-size: 1rem;
     font-weight: bold;
-    color: #393E41;
+    color: var(--txt);
 }
 
 .panel {
@@ -103,7 +109,7 @@ body,html {
     left: 0;
     width: 100%;
     height: 85%;
-    background-color: #f1f1f1;
+    background-color: var(--bg);
     border-radius: 24px 24px 0 0;
     transform: translateY(100%);
     transition: transform 0.4s ease;
@@ -118,7 +124,7 @@ body,html {
     font-family: "Space Mono", monospace;
 }
 .panel-nav {
-    background-color: #393E41;
+    background-color: var(--ob);
     border-radius: 17px;
     padding: 15px;
     justify-content: center;
@@ -130,12 +136,12 @@ body,html {
     border: none;
     font-size: 1.2rem;
     cursor: pointer;
-    color: #f1f1f1;
+    color: var(--bg);
 }
 .panel-judul {
     font-size: 1.5rem;
     font-weight: 700;
-    color: #f1f1f1;
+    color: var(--bg);
 }
 
 .sosmed-item {
@@ -144,16 +150,16 @@ body,html {
     gap: 12px;
     padding: 14px;
     margin-bottom: 10px;
-    background-color: #f1f1f1;
+    background-color: var(--bg);
     border-radius: 12px;
     text-decoration: none;
-    color: #393E41;
+    color: var(--txt);
     font-weight: bold;
     transition: background-color 0.2s ease;
 }
 
 .sosmed-item:hover {
-    background-color: rgba(233, 79, 55, 0.15);
+    background-color: rgba(43, 142, 225, 0.15);
 }
 
 .sosmed-icon {
@@ -164,23 +170,23 @@ body,html {
 .about-nama {
     font-size: 1.3rem;
     font-weight: 700;
-    color: #E94F37;
+    color: var(--ob);
     margin-bottom: 6px;
 }
 
 .about-info {
-    color: #393E41;
+    color: var(--bg);
     margin-bottom: 16px;
 }
 
 .about-garis {
     margin-bottom: 16px;
-    border-color: #e0e0e0;
+    border-color: var(--bg);
 }
 
 .about-label {
     font-weight: 700;
-    color: #393E41;
+    color: var(--txt);
     margin-bottom: 10px;
 }
 
@@ -191,8 +197,8 @@ body,html {
 }
 
 .tag {
-    background-color: rgba(233, 79, 55, 0.15);
-    color: #E94F37;
+    background-color: rgba(43, 142, 225, 0.15);
+    color: var(--txt);
     padding: 6px 12px;
     border-radius: 20px;
     font-size: 0.85rem;
@@ -207,7 +213,7 @@ body,html {
 }
 
 .project-item {
-    background-color: #f1f1f1;
+    background-color: var(--bg);
     border-radius: 12px;
     overflow: hidden;
     text-align: center;
@@ -222,7 +228,7 @@ body,html {
 .project-item p {
     font-size: 0.75rem;
     padding: 8px;
-    color: #393E41;
+    color: var(--txt);
     font-weight: bold;
 }
 
@@ -233,14 +239,14 @@ body,html {
     justify-content: center;
     padding: 20px;
     text-decoration: none;
-    color: #E94F37;
+    color: var(--ob);
     font-weight: bold;
     font-size: 2rem;
 }
 
 .project-link p {
     font-size: 0.75rem;
-    color: #E94F37;
+    color: var(--ob);
 }
 
 
