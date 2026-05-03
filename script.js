@@ -1,12 +1,12 @@
-const btnSosmed = document.getElementById("btn-sosmed")
+const btnSosmed = document.getElementById("btn-link")
 const btnAbout = document.getElementById("btn-about")
 const btnProject = document.getElementById("btn-project")
 
-const panelSosmed = document.getElementById("panel-sosmed")
+const panelSosmed = document.getElementById("panel-link")
 const panelAbout = document.getElementById("panel-about")
 const panelProject = document.getElementById("panel-project")
 
-const closeSosmed = document.getElementById("close-sosmed")
+const closeSosmed = document.getElementById("close-link")
 const closeAbout = document.getElementById("close-about")
 const closeProject = document.getElementById("close-project")
 

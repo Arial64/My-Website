@@ -11,14 +11,15 @@
     --ob: #393E41;
 }
 
-body,html {
+body, html {
     overflow: hidden;
     font-family: "Space Mono", monospace;
     background-color: var(--bg);
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    height: 100%;
+    max-height: 100vh;
 }
 
 .judul {
@@ -29,6 +30,7 @@ body,html {
 }
 
 .elemen {
+    overflow: hidden;
     font-family: "Space Mono", monospace;
     justify-content: center;
     text-align: center;
@@ -103,42 +105,69 @@ body,html {
     color: var(--txt);
 }
 
+.sosmed-item,
+.about-nama,
+.about-info,
+.about-garis,
+.about-label,
+.about-tags,
+.project-grid {
+    margin-left: 16px;
+    margin-right: 16px;
+}
+
+.sosmed-item:first-of-type,
+.about-nama {
+    margin-top: 16px;
+}
+
 .panel {
+    bottom: 0;
+    margin-bottom: 0;
+    padding-bottom: env(safe-area-inset-bottom);
+    visibility: hidden;
     position: fixed;
     bottom: 0;
     left: 0;
     width: 100%;
     height: 85%;
     background-color: var(--bg);
-    border-radius: 24px 24px 0 0;
+    border-radius: 24px 24px 0 0;;
     transform: translateY(100%);
     transition: transform 0.4s ease;
     z-index: 100;
-    overflow-y: auto;
+    overflow: hidden;
 }
 .panel.aktif {
+    visibility: visible;
     transform: translateY(0);
 }
 .panel-isi {
-    padding: 24px;
+    height: 100%;
+    padding: 0;
+    overflow-y: auto;
     font-family: "Space Mono", monospace;
 }
 .panel-nav {
+    display: flex;
     background-color: var(--ob);
-    border-radius: 17px;
-    padding: 15px;
-    justify-content: center;
+    padding: 15px 20px;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    justify-content: space-between;
     align-items: center;
 }
 .panel-close {
-    float: right;
     background: none;
     border: none;
     font-size: 1.2rem;
     cursor: pointer;
     color: var(--bg);
+    float: none;
 }
 .panel-judul {
+    margin: 0;
     font-size: 1.5rem;
     font-weight: 700;
     color: var(--bg);
