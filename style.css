@@ -146,7 +146,6 @@ body, html {
     height: 100%;
     padding: 0;
     overflow-y: auto;
-    font-family: "Space Mono", monospace;
 }
 .panel-nav {
     display: flex;
@@ -167,6 +166,7 @@ body, html {
     float: none;
 }
 .panel-judul {
+    font-family: "Space Mono", monospace;
     margin: 0;
     font-size: 1.5rem;
     font-weight: 700;
@@ -197,43 +197,26 @@ body, html {
 
 
 .about-nama {
-    font-size: 1.3rem;
+    display: flex;
+    justify-content: center;
+    font-family: "Montserrat";
+    font-size: clamp(1.5rem, 2rem ,2.5rem);
     font-weight: 700;
-    color: var(--ob);
+    color: var(--txt);
     margin-bottom: 6px;
 }
 
 .about-info {
-    color: var(--bg);
+    font-size: clamp(0.5rem, 1rem ,1.5rem);
+    color: var(--ob);
     margin-bottom: 16px;
 }
 
-.about-garis {
-    margin-bottom: 16px;
-    border-color: var(--bg);
-}
-
-.about-label {
-    font-weight: 700;
-    color: var(--txt);
-    margin-bottom: 10px;
-}
-
-.about-tags {
+.about-interest {
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
 }
-
-.tag {
-    background-color: rgba(43, 142, 225, 0.15);
-    color: var(--txt);
-    padding: 6px 12px;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    font-weight: bold;
-}
-
 
 .project-grid {
     display: grid;
