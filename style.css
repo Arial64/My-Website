@@ -18,7 +18,7 @@ body, html {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100%;
+    height: 100vh;
     max-height: 100vh;
 }
 
@@ -206,6 +206,27 @@ body, html {
     margin-bottom: 6px;
 }
 
+.info-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 16px 10px;
+    gap: 12px;
+}
+
+.foto-profil {
+    width: clamp(80px, 20vw, 140px);
+    height: clamp(80px, 20vw, 140px);
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.foto-profil img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
 .about-info {
     font-size: clamp(0.5rem, 1rem ,1.5rem);
     color: var(--ob);
@@ -213,9 +234,7 @@ body, html {
 }
 
 .about-interest {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
+    padding: 8px;
 }
 
 .project-grid {
